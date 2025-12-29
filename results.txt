@@ -1,0 +1,36 @@
+--- Personalized Education Advisor ---
+Initializing Data Assets...
+Log: Success. Loaded 100 users and 21 module items.
+Activity Generation: 1058 entries recorded.
+Matrix Density Check: 49.62% empty cells
+ML Model status: Training finalized.
+
+>>> Analysis for User_Node_1 [INT_001]
+Method A: Collaborative Filtering
+  1. JavaScript Fundamentals | Beginner | Score: 2.75
+  2. Full Stack Project | Advanced | Score: 2.02
+  3. Computer Vision | Advanced | Score: 1.35
+Method B: Attribute Similarity
+  1. JavaScript Fundamentals | Beginner | Match: 0.75
+  2. Git and Version Control | Beginner | Match: 0.5
+  3. Mobile App Design | Beginner | Match: 0.5
+
+>>> Analysis for User_Node_2 [INT_002]
+Method A: Collaborative Filtering
+  1. Git and Version Control | Beginner | Score: 1.81
+  2. Project Management | Beginner | Score: 1.59
+  3. Kubernetes Orchestration | Advanced | Score: 1.39
+Method B: Attribute Similarity
+  1. Machine Learning Basics | Intermediate | Match: 0.5
+  2. React Native Basics | Intermediate | Match: 0.5
+  3. Data Visualization with Matplotlib | Intermediate | Match: 0.5
+
+>>> Analysis for User_Node_3 [INT_003]
+Method A: Collaborative Filtering
+  1. Statistics for Data Science | Beginner | Score: 1.9
+  2. Project Management | Beginner | Score: 1.59
+  3. React.js Development | Intermediate | Score: 1.48
+Method B: Attribute Similarity
+  ! Insufficient high-rating history
+
+--- Analytics Overview ---
